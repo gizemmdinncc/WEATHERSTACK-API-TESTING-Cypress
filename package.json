@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "artillery": "^2.0.21",
+    "cypress": "^15.11.0"
+  }
+}
